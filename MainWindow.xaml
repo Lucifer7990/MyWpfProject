@@ -11,26 +11,66 @@
         Height="450"
         Width="800">
 
-    <Grid Margin="20">
-        <StackPanel>
-            <!-- Title -->
-            <TextBlock Text="Welcome to Material Design in WPF"
-                       FontSize="20"
-                       Margin="0 0 0 20"
-                       Foreground="{DynamicResource MaterialDesignBody}"/>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
 
-            <!-- Material TextBox -->
-            <TextBox materialDesign:HintAssist.Hint="Enter your name"
-                     Style="{StaticResource MaterialDesignOutlinedTextBox}"
-                     Width="250"
-                    Margin="0 0 0 20"/>
+        <TextBlock Text="Accounting"
+                   Background="#025F67"
+                   Foreground="#F7F6F2"
+                   Grid.Row="0"
+                   Padding="30 10"
+                   Grid.Column="0"
+                   FontSize="24"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"/>
 
-            <!-- Material Button -->
-            <Button Content="Submit"
-                    Style="{StaticResource MaterialDesignRaisedLightButton}"/>
+        <Border Grid.Row="0"
+                Grid.Column="1"
+                Background="#BCC5CC"
+                HorizontalAlignment="Stretch"
+                VerticalAlignment="Stretch"
+                Width="Auto"
+                Height="Auto">
+            <StackPanel Orientation="horizontal"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Center">
+                <Button Content="Dashboard"
+                        Style="{StaticResource MaterialDesignFlatButton}"
+                        Margin="5 0"/>
+                <Button Content="Reports"
+                        Style="{StaticResource MaterialDesignFlatButton}"
+                        Margin="5 0"/>
+                <Button Content="Settings"
+                        Style="{StaticResource MaterialDesignFlatButton}"
+                        Margin="5 0"/>
+            </StackPanel>
+        </Border>
+        <Border Background="#025F67"
+                Grid.Row="1"
+                Grid.Column="0"
+                
+                Padding="10"
+                Width="Auto">
+            <StackPanel Orientation="Vertical">
+                <Button Content="Dashboard" Foreground="#BCC5CC"
+                        Style="{StaticResource MaterialDesignFlatButton}"
+                        Margin="5 0"/>
+                <Button Content="Reports" Foreground="#BCC5CC"
+                        Style="{StaticResource MaterialDesignFlatButton}"
+                        Margin="5 0"/>
+                <Button Content="Settings" Foreground="#BCC5CC"
+                        Style="{StaticResource MaterialDesignFlatButton}"
+                        Margin="5 0"/>
+            </StackPanel>
+        </Border>
 
-            <ToggleButton Content="{materialDesign:PackIcon SmileyHappy}" HorizontalAlignment="Center" VerticalAlignment="Center" Style="{StaticResource MaterialDesignActionLightToggleButton}"/>
-        </StackPanel>
+
     </Grid>
-
 </Window>
