@@ -1,0 +1,36 @@
+﻿<Window x:Class="MyWpfApptest.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:local="clr-namespace:MyWpfApptest"
+        mc:Ignorable="d"
+        Background="{DynamicResource MaterialDesignPaper}"
+        Title="MainWindow"
+        Height="450"
+        Width="800">
+
+    <Grid Margin="20">
+        <StackPanel>
+            <!-- Title -->
+            <TextBlock Text="Welcome to Material Design in WPF"
+                       FontSize="20"
+                       Margin="0 0 0 20"
+                       Foreground="{DynamicResource MaterialDesignBody}"/>
+
+            <!-- Material TextBox -->
+            <TextBox materialDesign:HintAssist.Hint="Enter your name"
+                     Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                     Width="250"
+                    Margin="0 0 0 20"/>
+
+            <!-- Material Button -->
+            <Button Content="Submit"
+                    Style="{StaticResource MaterialDesignRaisedLightButton}"/>
+
+            <ToggleButton Content="{materialDesign:PackIcon SmileyHappy}" HorizontalAlignment="Center" VerticalAlignment="Center" Style="{StaticResource MaterialDesignActionLightToggleButton}"/>
+        </StackPanel>
+    </Grid>
+
+</Window>
