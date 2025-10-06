@@ -43,12 +43,15 @@
                         VerticalAlignment="Center">
                 <Button Content="Dashboard"
                         Style="{StaticResource MaterialDesignFlatButton}"
+                        Click="Dashboard_Click"
                         Margin="5 0"/>
                 <Button Content="Reports"
+                        Click="Reports_Click"
                         Style="{StaticResource MaterialDesignFlatButton}"
                         Margin="5 0"/>
                 <Button Content="Settings"
                         Style="{StaticResource MaterialDesignFlatButton}"
+                        Click="Settings_Click"
                         Margin="5 0"/>
             </StackPanel>
         </Border>
@@ -61,16 +64,19 @@
             <StackPanel Orientation="Vertical">
                 <Button Content="Dashboard" Foreground="#BCC5CC"
                         Style="{StaticResource MaterialDesignFlatButton}"
+                        Click="Dashboard_Click"
                         Margin="5 0"/>
                 <Button Content="Reports" Foreground="#BCC5CC"
                         Style="{StaticResource MaterialDesignFlatButton}"
+                        Click="Reports_Click"
                         Margin="5 0"/>
                 <Button Content="Settings" Foreground="#BCC5CC"
+                        Click="Settings_Click"
                         Style="{StaticResource MaterialDesignFlatButton}"
                         Margin="5 0"/>
             </StackPanel>
         </Border>
 
-
+        <ContentControl x:Name="MainContent" Grid.Column="1" Grid.Row="1"/>
     </Grid>
 </Window>

@@ -1,0 +1,11 @@
+<UserControl x:Class="MyWpfApptest.Views.Reports"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:ScottPlot="clr-namespace:ScottPlot.WPF;assembly=ScottPlot.WPF"
+             mc:Ignorable="d">
+    <Grid Background="#BBB555">
+        <ScottPlot:WpfPlot x:Name="WpfPlot1" Height="100"/>
+    </Grid>
+</UserControl>
