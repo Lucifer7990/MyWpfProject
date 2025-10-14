@@ -183,7 +183,6 @@
                 Grid.ColumnSpan="4"
                 Margin="10"
                 Padding="20"
-                Height="600"
                 Effect="{DynamicResource DropShadow}">
             <StackPanel>
                 <TextBlock Text="Sales Overview"
@@ -191,16 +190,20 @@
                            Foreground="#025F67"
                            Margin="0 0 0 10"/>
 
-                <TextBlock Text="₹12,340"
-                           FontSize="32"
-                            FontWeight="Bold"
-
-                           Foreground="#333"/>
-
-                <TextBlock Text="Growth: +8.5%"
-                           FontSize="12"
-                           Foreground="Green"
-                           Margin="0 5 0 0"/>
+                <!-- DataGrid -->
+            <DataGrid x:Name="SalesDataGrid"
+                      Grid.Row="1"
+                      AutoGenerateColumns="True"
+                      HeadersVisibility="Column"
+                      CanUserAddRows="False"
+                      CanUserDeleteRows="False"
+                      IsReadOnly="True"
+                      AlternatingRowBackground="#F5F5F5"
+                      GridLinesVisibility="None"
+                      BorderThickness="0"
+                      FontSize="14"
+                      Background="#FAFAFA"
+                      Foreground="#333"/>
             </StackPanel>
         </Border>
     </Grid>
